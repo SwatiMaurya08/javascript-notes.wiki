@@ -3,4 +3,4 @@ Welcome to the javascript-notes wiki!
 1. [Introduction](https://github.com/SwatiMaurya08/javascript-notes/wiki/Introduction)
 2. [Way of Adding Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Way-of-Adding-javascript)
 3. [Script Tag in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Script-Tag-in-Javascript)
-4. [Function in Javascript]()
+4. [Function in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Functions-in-Javascript)
