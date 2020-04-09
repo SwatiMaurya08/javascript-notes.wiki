@@ -1,0 +1,1 @@
+Javascript is the programming language of _HTML_ and the _web_. It makes web page dynamic. It is interpreted programming language with object-oriented capabilities.
