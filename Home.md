@@ -8,3 +8,4 @@ Welcome to the javascript-notes wiki!
 6. [Data Types in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Data-Types-in-Javascript)
 7. [Operators in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Operators-in-Javascript)
 8. [prompt() in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/prompt()-function-in-Javascript)
+9. [If else Statement in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/If...-else-Statement-in--Javascript)
