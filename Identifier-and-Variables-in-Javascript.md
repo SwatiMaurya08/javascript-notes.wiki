@@ -37,6 +37,16 @@ Storing a value in a variable is called variable initialization. You can do vari
 
 Note − Use the var keyword only for declaration or initialization, once for the life of any variable name in a document. You should not re-declare same variable twice.
 
+Rules of declaring Variables :
+1. Variables can contain combinations  of letters, digits,underscore and dollar sign.
+2. Must begin with letters A-Z or a-z or underscore or dollar sign.
+3. A variable name cannot start with a number.
+4. Must not contain  any  special character.
+5. Javascript is case-sensitive.
+6. can't use reserved keywords.
+
+
+
 ### JavaScript Variable Scope
 The scope of a variable is the region of your program in which it is defined. JavaScript variables have only two scopes.
 
