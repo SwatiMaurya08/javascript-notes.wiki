@@ -5,3 +5,4 @@ Welcome to the javascript-notes wiki!
 3. [Script Tag in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Script-Tag-in-Javascript)
 4. [Function in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Functions-in-Javascript)
 5. [Identifiers and Variables in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Identifier-and-Variables-in-Javascript)
+6. [Data Types in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Data-Types-in-Javacript)
