@@ -74,6 +74,12 @@ Within the body of a function, a local variable takes precedence over a global v
 
 This produces the following result −: Local
 
+## JavaScript Reserved Words
+
+A list of all the reserved words in JavaScript are given in the following table. They cannot be used as JavaScript variables, functions, methods, loop labels, or any object names.
+
+Examples: abstract,abstract,Boolean,break,byte,case etc.
+
 
 
 
