@@ -4,4 +4,4 @@ Welcome to the javascript-notes wiki!
 2. [Way of Adding Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Way-of-Adding-javascript)
 3. [Script Tag in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Script-Tag-in-Javascript)
 4. [Function in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Functions-in-Javascript)
-5. [Identifiers in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Identifier-in-Javascript)
+5. [Identifiers and Variables in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Identifier-in-Javascript)
