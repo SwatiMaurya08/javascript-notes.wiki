@@ -9,4 +9,4 @@ Welcome to the javascript-notes wiki!
 7. [Operators in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Operators-in-Javascript)
 8. [prompt() in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/prompt()-function-in-Javascript)
 9. [If else Statement in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/If...-else-Statement-in--Javascript)
-10.[Switch in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Switch-Statement-in-Javascript)
+10. [Switch in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Switch-Statement-in-Javascript)
