@@ -1,4 +1,4 @@
-## Function in Javascript
+## Write Function in Javascript
 
 * _document.write()_
 
