@@ -11,4 +11,4 @@ Welcome to the javascript-notes wiki!
 9. [If else Statement in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/If...-else-Statement-in--Javascript)
 10. [Switch in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Switch-Statement-in-Javascript)
 11. [Loops in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Loops-in-Javascript)
-12. [Functions in Javascript]()
+12. [Functions in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Functions-in-Javascript)
