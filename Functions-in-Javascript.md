@@ -28,7 +28,7 @@ function function_name()
 }
 
 **Example:**
-```jA=avascript
+```javascript
 Function display()
 {
     Document.write("Javascript");
@@ -53,9 +53,29 @@ display()
 
 ## Function Parameters
 
+Till now, we have seen functions without parameters. But there is a facility to pass different parameters while calling a function. These passed parameters can be captured inside the function and any manipulation can be done over those parameters. A function can take multiple parameters separated by comma.
 
+**Syntax:**
 
+function function_name(parameter1,parameter2...)
+{
+     Block of Statement
+}
 
+**Example:**
+
+function display(name)
+{
+  document.write(name);
+}
+
+1. Javascript function definations do  not specify data type for the parameters.
+2. JavaScript function do  not perform type checking on the  passed atgument.
+3. Javascript function do  not  check  the number of  argument received.
+
+## Function Argument Missing
+
+If a  function is called with missing argument, the missing value are  set  to  undefined.
 
 
 
