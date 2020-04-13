@@ -51,6 +51,10 @@ display()
 3. Do not use reserved keywords.
 4. Function name are  case-sensitive  in javascript.
 
+## Function Parameters
+
+
+
 
 
 
