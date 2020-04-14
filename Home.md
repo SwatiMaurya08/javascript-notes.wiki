@@ -12,3 +12,4 @@ Welcome to the javascript-notes wiki!
 10. [Switch in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Switch-Statement-in-Javascript)
 11. [Loops in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Loops-in-Javascript)
 12. [Functions in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Functions-in-Javascript)
+13. [Javascript Objects](https://github.com/SwatiMaurya08/javascript-notes/wiki/Objects-in-Javascript)
