@@ -48,7 +48,21 @@ Variables declared inside any function with var keyword are called local variabl
 **Example:**
 
 ```javascript
-
+<html>
+  <head>
+    <title>
+      Local Scope
+    </title>
+  </head>
+  <body>
+    <script>
+      function disp() {
+        var j = "I am Local Variable"; //Local Variable
+        document.write(j + "<br/>");
+      }
+    </script>
+  </body>
+</html>
 ```
 
 ### Points to Remember :
@@ -62,3 +76,32 @@ Variables declared inside any function with var keyword are called local variabl
 7. Global variable and local variable can have same name without affecting each other.
 8. JavaScript does not allow block level scope inside { } brackets.
 
+
+## Variable Hoisting
+
+Hoisting is Javascript's default behaviour of moving declaraction to the top of the function, if  defined in a function, or top of the global context, if outside a function.
+
+There  are two  thing when we  write  the  variable 
+
+var a;  ---> Variable declaration
+
+a= 10;  ---> Variable Initialisation
+
+**Example:**
+
+We write like this
+```javascript
+var a = 10;
+document.write(a);
+var b =  20 ;
+```
+
+Compile Phase:
+
+```javascriot
+var a;
+var b;
+a =10;
+document.write(a);
+b = 20;
+```
