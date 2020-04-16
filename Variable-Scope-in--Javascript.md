@@ -11,9 +11,45 @@ There are two types of scope in JavaScript.
 
 Variables declared outside of any function become global variables. Global variables can be accessed and modified from any function.
 
+**Example:**
+
+```javascript
+<html>
+  <head>
+    <title>
+      Global Scope
+    </title>
+  </head>
+  <body>
+    <script>
+      var i = "I am Global Scope"; //Global Variabe
+      function show() {
+        document.write(i + "<br/>"); // Inside Function
+      }
+      show();
+      document.write(i + "<br/>"); // Outside function
+
+      function display() {
+        document.write(i + "<br>"); // inside function
+      }
+      display();
+      if (true) {
+        document.write(i + "<br/>"); // inside block
+      }
+    </script>
+  </body>
+</html>
+```
+
 ### Local Scope
 
 Variables declared inside any function with var keyword are called local variables. Local variables cannot be accessed or modified outside the function declaration.
+
+**Example:**
+
+```javascript
+
+```
 
 ### Points to Remember :
 
