@@ -1,0 +1,1 @@
+## variable Scope in Javascript
