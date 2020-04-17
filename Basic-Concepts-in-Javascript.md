@@ -53,7 +53,7 @@ var a = function(){
 a();
 ```
 
-If we want  to  paas  the  parameter  in anonymous function
+If we want  to  pass  the  parameter  in anonymous function
 ```javascript
 var a = function(x,y){
  document.write(x  + "" + y);
