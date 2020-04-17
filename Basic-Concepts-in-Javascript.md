@@ -60,3 +60,14 @@ var a = function(x,y){
 };
 a(10,20); 
 ```
+
+## Passing anonymous function as argument
+
+```javascript
+function disp(myfun){
+return myfun();
+}
+document.write(disp(function(){
+return "Hello";
+}));
+```
