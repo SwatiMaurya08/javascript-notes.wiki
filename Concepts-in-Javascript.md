@@ -59,3 +59,24 @@ document.write(b);   //not exist - undefined error
 </html>
 ```
 
+
+## Null in Javascript
+
+The null  value indicates an empty value; it is essentially a placeholder that represents "nothing".The null value is  defined as an empty object so  using typeof operator on a variable holding null shows its type to be object.
+
+```javascript
+<html>
+  <head>
+    <title>
+      Null
+    </title>
+  </head>
+  <body>
+    <script>
+      var a = null;    // "null" typeof is Object 
+      document.write(a + "<br/>");
+      document.write(typeof a + "<br/>");
+    </script>
+  </body>
+</html>
+```
