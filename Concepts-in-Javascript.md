@@ -1,0 +1,1 @@
+## Typeof Operator in Javascript
