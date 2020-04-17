@@ -105,3 +105,22 @@ a =10;
 document.write(a);
 b = 20;
 ```
+
+* A variable can be used before it has been declared.
+* Only Variable declaration are  hosted to  the top, not  the variable initialisation.
+
+We write like this:
+```javascrit
+a=10;
+document.write(a);
+var a ;
+```
+
+Compile Phase:
+```javascript
+var a ;
+a = 10;
+document.write(a);
+```
+
+
