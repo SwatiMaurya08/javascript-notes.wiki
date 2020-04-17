@@ -123,4 +123,61 @@ a = 10;
 document.write(a);
 ```
 
+## var, let and const
+
+* var --> The scope of variable declared with var is its current execution context, which  is either enclosing function or, for variable declared outside any  function, global.
+
+Variables declared with the var keyword can not have Block Scope.
+
+Variables declared inside a block {} can be accessed from outside the block.
+
+**Example:**
+```javascript
+{
+  var x = 2;
+}
+// x CAN be used here
+```
+
+* let --> Allows you to  declare variable that are limited in scope to the block, statement or expression on which  it is  used.
+
+Variables declared with the let keyword can have Block Scope.
+
+Variables declared inside a block {} can not be accessed from outside the block.
+
+**Example:**
+```javascript
+{
+  let x = 2;
+}
+// x can NOT be used here
+```
+```javascript
+var x = 10;
+// Here x is 10
+{
+  var x = 2;
+  // Here x is 2
+}
+// Here x is 2
+```
+```javascript
+var x = 10;
+// Here x is 10
+{
+  let x = 2;
+  // Here x is 2
+}
+// Here x is 10
+```
+
+* const --> This declaration creates a constant whose scope can be either local or global to the block in which it is declared.Global constant do not become properties of the window object, unlike var variables. 
+
+The keyword const is a little misleading.
+
+It does NOT define a constant value. It defines a constant reference to a value.
+
+Because of this, we cannot change constant primitive values, but we can change the properties of constant objects.
+
+
 
