@@ -16,3 +16,4 @@ Welcome to the javascript-notes wiki!
 14. [Variable Scope in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Variable-Scope-in--Javascript)
 15. [Basic functions in javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Basic-Concepts-in-Javascript)
 16. [Concepts of Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/Concepts-in-Javascript)
+17. [OOP in Javascript](https://github.com/SwatiMaurya08/javascript-notes/wiki/OOP'S-concept-in-Javascript)
